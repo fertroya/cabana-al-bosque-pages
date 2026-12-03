@@ -1,0 +1,27 @@
+{
+  "id": "story-daily-2026-12-03-en",
+  "locale": "en",
+  "format": "video",
+  "hasAudio": true,
+  "musicTrack": "modern-pop-pulse.mp3",
+  "musicSource": "fallback",
+  "copySource": "fallback",
+  "mode": "promo-libres",
+  "energy": "hook",
+  "layout": "cinema-bar",
+  "pace": "lively",
+  "usesWeather": false,
+  "availability": {
+    "nights": 18,
+    "start": "2026-12-03",
+    "end": "2026-12-21"
+  },
+  "photo": "galeria/instagrameables/img-9238.jpg",
+  "theme": "cabaña",
+  "weather": null,
+  "weatherBadge": null,
+  "title": "Dos camas y vista a los pinos",
+  "subtitle": "Bed, window and pines outside — green on the other side of the glass.",
+  "eyebrow": "Cabaña al Bosque · Thursday, Dec 3",
+  "cta": "Book → link in bio"
+}
