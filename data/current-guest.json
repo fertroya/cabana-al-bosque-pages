@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-23",
-  "firstName": null,
-  "checkIn": null,
-  "checkOut": null,
-  "fetchedAt": "2026-12-23T17:40:22.238Z",
-  "reason": "none"
+  "date": "2026-12-24",
+  "firstName": "Ludmila",
+  "checkIn": "2026-12-24",
+  "checkOut": "2027-01-02",
+  "fetchedAt": "2026-12-24T17:29:31.148Z",
+  "reason": "single"
 }
