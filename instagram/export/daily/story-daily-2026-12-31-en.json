@@ -1,0 +1,27 @@
+{
+  "id": "story-daily-2026-12-31-en",
+  "locale": "en",
+  "format": "video",
+  "hasAudio": true,
+  "musicTrack": "modern-pop-pulse.mp3",
+  "musicSource": "fallback",
+  "copySource": "fallback",
+  "mode": "promo-libres",
+  "energy": "hook",
+  "layout": "cinema-bar",
+  "pace": "lively",
+  "usesWeather": false,
+  "availability": {
+    "nights": 108,
+    "start": "2027-01-12",
+    "end": "2027-04-30"
+  },
+  "photo": "galeria/instagrameables/img-9293.jpg",
+  "theme": "cabaña",
+  "weather": null,
+  "weatherBadge": null,
+  "title": "Despertar con vista a los pinos",
+  "subtitle": "Bed, window and pines outside — green on the other side of the glass.",
+  "eyebrow": "Cabaña al Bosque · Thursday, Dec 31",
+  "cta": "Book → link in bio"
+}
