@@ -1,0 +1,27 @@
+{
+  "id": "story-daily-2027-01-02",
+  "locale": "es",
+  "format": "video",
+  "hasAudio": true,
+  "musicTrack": "modern-pop-pulse.mp3",
+  "musicSource": "fallback",
+  "copySource": "fallback",
+  "mode": "promo-libres",
+  "energy": "vivaz",
+  "layout": "editorial-left",
+  "pace": "lively",
+  "usesWeather": false,
+  "availability": {
+    "nights": 110,
+    "start": "2027-01-12",
+    "end": "2027-05-02"
+  },
+  "photo": "galeria/instagrameables/img-9238.jpg",
+  "theme": "cabaña",
+  "weather": null,
+  "weatherBadge": null,
+  "title": "Dos camas y vista a los pinos",
+  "subtitle": "Cama, ventana y pinos afuera: despertás con el verde del otro lado del vidrio.",
+  "eyebrow": "Cabaña al Bosque · sábado, 2 ene",
+  "cta": "Reservá → link en bio"
+}
